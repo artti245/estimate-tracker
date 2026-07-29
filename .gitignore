@@ -1,0 +1,35 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Переменные окружения — все реальные значения только локально
+.env*
+!.env.example
+
+# Данные заказчика не должны попадать в репозиторий ни при каких условиях.
+# Реальные сметы, ведомости, сканы и фотографии кладём в test-data/ — он игнорируется целиком.
+test-data/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Исключение: обезличенные фикстуры-примеры (см. fixtures/README.md).
+# .xlsx там не хранится — он генерируется из .csv скриптом `npm run fixtures`.
+!fixtures/*.csv
+
+# Дампы и артефакты БД
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+drizzle/
