@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "description": "Учёт фактического выполнения работ по смете: импорт смет из Excel, отчёты прораба, согласование и расчёт сдельной оплаты",
-  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
